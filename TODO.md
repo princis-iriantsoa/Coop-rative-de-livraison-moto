@@ -15,7 +15,7 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : nom, prénom |RAKOTOHRINSIVO  iriantsoa princis prudence |
+| Étudiant 1 : nom, prénom |RAKOTOHARINAIVO  iriantsoa princis prudence |
 | Étudiant 1 : numéro étudiant | ETU004653 |
 | Étudiant 1 : user Git | |
 | Étudiant 2 : nom, prénom |  |
@@ -24,6 +24,7 @@
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL|
 | Lien du dépôt Git | https://github.com/princis-iriantsoa/Coop-rative-de-livraison-moto.git|
 | Date de dernière mise à jour | 14/13/2026|
+
 
 ## Avancement global
 
