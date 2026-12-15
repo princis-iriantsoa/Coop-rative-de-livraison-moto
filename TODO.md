@@ -18,7 +18,7 @@
 | Étudiant 1 : nom, prénom |RAKOTOHARINAIVO  iriantsoa princis prudence |
 | Étudiant 1 : numéro étudiant | ETU004653 |
 | Étudiant 1 : user Git | princis iriantsoa|
-| Étudiant 2 : nom, prénom | A|
+| Étudiant 2 : nom, prénom | |
 | Étudiant 2 : numéro étudiant |  |
 | Étudiant 2 : user Git |  |
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL|
